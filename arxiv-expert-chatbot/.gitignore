@@ -1,0 +1,15 @@
+dataset/arxiv-metadata-oai-snapshot.json
+
+__pycache__/
+*.pyc
+
+venv/
+.env
+
+faiss_index/
+
+qwen_model/
+smollm_model/
+trained_model/
+
+.streamlit/
